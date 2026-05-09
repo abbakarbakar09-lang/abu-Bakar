@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABK YouTube</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #111;
+      color: white;
+    }
+
+    header {
+      background: red;
+      padding: 20px;
+      text-align: center;
+      font-size: 35px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(to right, #000000, #1f1f1f);
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+      color: red;
+    }
+
+    .hero p {
+      font-size: 22px;
+      max-width: 700px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 15px 35px;
+      background: red;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: white;
+      color: red;
+    }
+
+    .videos {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .videos h2 {
+      font-size: 40px;
+      margin-bottom: 40px;
+      color: red;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    ABK YouTube
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to ABK</h1>
+    <p>
+      Watch amazing YouTube videos, cartoons, entertainment, funny clips, and much more on ABK Channel.
+    </p>
+    <a href="https://www.youtube.com" class="btn" target="_blank">Subscribe Now</a>
+  </section>
+
+  <section class="about" style="padding:60px 20px;text-align:center;background:#181818;">
+    <h2 style="font-size:40px;color:red;margin-bottom:20px;">About ABK</h2>
+    <p style="max-width:800px;margin:auto;font-size:20px;line-height:1.8;">
+      ABK is an entertainment YouTube channel where you can enjoy funny cartoons, viral shorts, family stories, gaming clips, and daily entertainment videos.
+    </p>
+  </section>
+
+  <section style="padding:60px 20px;text-align:center;">
+    <h2 style="font-size:40px;color:red;margin-bottom:40px;">Why Choose ABK?</h2>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+      <div class="card">
+        <h3>🎬 Daily Videos</h3>
+        <p>New entertaining videos uploaded every day.</p>
+      </div>
+
+      <div class="card">
+        <h3>😂 Funny Content</h3>
+        <p>Enjoy comedy and funny cartoon clips anytime.</p>
+      </div>
+
+      <div class="card">
+        <h3>🔥 Viral Shorts</h3>
+        <p>Watch trending and viral YouTube shorts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="videos">
+    <h2>Latest Videos</h2>
+
+    <div class="video-grid">
+      <div class="card">
+        <img src="https://picsum.photos/400/250?1" alt="Video 1">
+        <h3>Funny Cartoon Video</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/400/250?2" alt="Video 2">
+        <h3>Family Cartoon Story</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/400/250?3" alt="Video 3">
+        <h3>Entertainment Shorts</h3>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:60px 20px;background:#181818;text-align:center;">
+    <h2 style="font-size:40px;color:red;margin-bottom:40px;">Our Services</h2>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+      <div class="card">
+        <h3>🎥 HD Quality Videos</h3>
+        <p>Enjoy high-quality videos with smooth viewing experience.</p>
+      </div>
+
+      <div class="card">
+        <h3>📱 Mobile Friendly</h3>
+        <p>Website works perfectly on mobile phones and computers.</p>
+      </div>
+
+      <div class="card">
+        <h3>⚡ Fast Loading</h3>
+        <p>Fast and responsive website for better user experience.</p>
+      </div>
+
+      <div class="card">
+        <h3>🌍 Worldwide Access</h3>
+        <p>Watch ABK videos anytime from anywhere in the world.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:60px 20px;text-align:center;">
+    <h2 style="font-size:40px;color:red;margin-bottom:30px;">Subscribe to ABK</h2>
+    <p style="font-size:20px;margin-bottom:25px;">Join our YouTube family and never miss new videos.</p>
+
+    <form style="max-width:500px;margin:auto;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <input type="email" placeholder="Enter your email" style="padding:15px;width:300px;border:none;border-radius:10px;">
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </section>
+
+  <section style="padding:60px 20px;background:#181818;text-align:center;">
+    <h2 style="font-size:40px;color:red;margin-bottom:40px;">Contact Us</h2>
+
+    <p style="font-size:20px;line-height:2;">
+      📧 Email: abkchannel@gmail.com <br>
+      ▶ YouTube: ABK Channel <br>
+      📍 Pakistan
+    </p>
+  </section>
+
+  <section style="padding:60px 20px;text-align:center;">
+    <h2 style="font-size:40px;color:red;margin-bottom:30px;">Featured YouTube Videos</h2>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;">
+      <iframe height="220" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" frameborder="0" allowfullscreen style="width:100%;border-radius:15px;"></iframe>
+
+      <iframe height="220" src="https://www.youtube.com/embed/ysz5S6PUM-U" title="YouTube video" frameborder="0" allowfullscreen style="width:100%;border-radius:15px;"></iframe>
+    </div>
+  </section>
+
+  <section style="padding:60px 20px;background:#181818;text-align:center;">
+    <h2 style="font-size:40px;color:red;margin-bottom:30px;">ABK Login</h2>
+
+    <form style="max-width:450px;margin:auto;display:flex;flex-direction:column;gap:15px;">
+      <input type="text" placeholder="Username" style="padding:15px;border:none;border-radius:10px;">
+      <input type="password" placeholder="Password" style="padding:15px;border:none;border-radius:10px;">
+      <button class="btn">Login</button>
+    </form>
+  </section>
+
+  <section style="padding:60px 20px;text-align:center;">
+    <h2 style="font-size:40px;color:red;margin-bottom:30px;">Website Features</h2>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+      <div class="card">
+        <h3>🌙 Dark Mode</h3>
+        <p>Modern dark theme for stylish look.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎮 Gaming Style</h3>
+        <p>Cool gaming and cartoon inspired design.</p>
+      </div>
+
+      <div class="card">
+        <h3>📲 App Style Layout</h3>
+        <p>Website looks like a mobile app experience.</p>
+      </div>
+
+      <div class="card">
+        <h3>🚀 Smooth Animation</h3>
+        <p>Modern hover and transition animations.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 ABK YouTube Channel | All Rights Reserved
+  </footer>
+
+</body>
